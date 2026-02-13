@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+    <title>Interest Island Portfolio</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@100;300;400;500;700;900&display=swap" rel="stylesheet"/>
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-green": "#2bee6c",
+                        "primary-green-dark": "#1fae4e",
+                        "primary-pink": "#ff7eb3",
+                        "teal-tree": "#1abc9c",
+                        "island-sky": "#e0f2fe",
+                        "island-mint": "#ecfdf5",
+                        "brand-dark": "#1f2937",
+                        "brand-gray": "#4b5563",
+                    },
+                    fontFamily: {
+                        "sans": ["'Noto Sans SC'", "sans-serif"],
+                    },
+                    boxShadow: {
+                        'clay-card': '12px 12px 24px rgba(163, 177, 198, 0.3), -12px -12px 24px rgba(255, 255, 255, 0.8)',
+                        'clay-btn': '8px 8px 16px rgba(43, 238, 108, 0.2), -4px -4px 12px rgba(255, 255, 255, 0.8)',
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f0f2f5;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+</body>
+</html>
